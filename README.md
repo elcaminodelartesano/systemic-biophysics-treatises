@@ -1,5 +1,6 @@
 # El Chasis Toroidal / The Toroidal Chassis
-[[![DOI](https://zenodo.org)](https://doi.org)](https://zenodo.org + /badge/DOI/10.5281/zenodo.25090086.svg)
+**Official DOI (Zenodo / CERN):** `10.5281/zenodo.25090086` — https://doi.org
+
 
 > 📄 **Language / Idioma:** 
 > 🇪🇸 [Leer en Español](./es/El%20Chasis%20Toroidal.md) | 🇬🇧 [Read in English](./en/The%20Toroidal%20Chassis.md)
