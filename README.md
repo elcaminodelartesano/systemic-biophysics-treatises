@@ -1,27 +1,43 @@
-# El Chasis Toroidal / The Toroidal Chassis
-**Official DOI (Zenodo / CERN):** `10.5281/zenodo.25090086` — https://doi.org
+# Tratados de Biofísica Sistémica / Systemic Biophysics Treatises
+**Serie de 7 Monográficos sobre Biofísica No Lineal, Electrodinámica Tisular y Autarquía del Terreno Biológico**  
+*A 7-Monograph Series on Non-Linear Biophysics, Tissue Electrodynamics, and Biological Terrain Autarky*
 
-
-> 📄 **Language / Idioma:** 
-> 🇪🇸 [Leer en Español](./es/El%20Chasis%20Toroidal.md) | 🇬🇧 [Read in English](./en/The%20Toroidal%20Chassis.md)
-
----
-
-## 📌 Descripción del Repositorio
-
-Este repositorio contiene la especificación técnica completa y el desarrollo monográfico de **El Chasis Toroidal**, una propuesta epistemológica y biofísica que desplaza el paradigma reduccionista-mecanicista de la medicina convencional hacia un modelo unificado basado en la **termodinámica de procesos irreversibles fuera del equilibrio**, la **electrodinámica cuántica tisular (QED)** y la **física de la información biológica**.
-
-The repository contains the complete monograph and technical specification in both **Spanish** and **English**.
+> 🌍 **Language / Idioma:** 🇪🇸 [Explorar carpeta en Español (`es/`)](./es) | 🇬🇧 [Browse English folder (`en/`)](./en)
 
 ---
 
-## 🛠️ Estructura del Repositorio / Repository Structure
+## 📌 Descripción de la Serie / Series Overview
 
-* **`es/`**: Monografía completa en español (`El Chasis Toroidal.md`).
-* **`en/`**: Complete monograph in English (`The Toroidal Chassis.md`).
+**🇪🇸 Español:**  
+Este repositorio reúne la especificación técnica completa y el desarrollo teórico de una **serie de 7 monográficos** dedicados a la biofísica de sistemas aplicada al organismo humano. La obra desplaza el paradigma reduccionista-mecanicista de la biomedicina convencional hacia un marco unificado basado en la **termodinámica de procesos irreversibles fuera del equilibrio** (Prigogine), la **electrodinámica cuántica tisular — QED** (Del Giudice, Preparata), la **física del agua interfacial — EZ Water** (Pollack) y la **teoría matemática de la información** (Shannon).
+
+**🇬🇧 English:**  
+This repository houses the complete technical specification and theoretical development of a **7-monograph series** dedicated to systems biophysics applied to the living organism. The work shifts the mechanistic-reductionist paradigm of conventional biomedicine toward a unified framework grounded in **non-equilibrium thermodynamics of irreversible processes** (Prigogine), **tissue Quantum Electrodynamics — QED** (Del Giudice, Preparata), **interfacial water physics — EZ Water** (Pollack), and **mathematical information theory** (Shannon).
 
 ---
 
-## 📜 Licencia / License
+## 📚 Índice de los 7 Monográficos / Index of the 7 Monographs
 
-Este material se distribuye bajo la licencia **MIT / Creative Commons Attribution 4.0 International (CC BY 4.0)**.
+| Nº | Título en Español (`es/`) | English Title (`en/`) | Estado / Status | DOI (Zenodo / CERN) |
+| :-: | :--- | :--- | :---: | :--- |
+| **01** | **Tratado de Fotodinámica Mitocondrial y Coherencia Óptica Tisular** | **Treatise on Mitochondrial Photodynamics and Tissue Optical Coherence** | 🟢 Disponible | *(Asignación el 17/12/2026)* |
+| **02** | **Tratado de Neuro-Bioseguridad y Cibernética de la Memoria** | **Treatise on Neuro-Biosecurity and Cybernetics of Memory** | 🟡 En preparación | — |
+| **03** | **Tratado de Termodinámica de los Insumos y Física Informacional del Alimento** | **Treatise on Thermodynamics of Inputs and Informational Physics of Nutrition** | 🟡 En preparación | — |
+| **04** | **Tratado de Ósmosis Vagal y Biofísica del Freno Autonómico** | **Treatise on Vagal Osmosis and Biophysics of the Autonomic Brake** | 🟡 En preparación | — |
+| **05** | **Tratado de Fascia, Tixotropía y Transducción Piezoeléctrica** | **Treatise on Fascia, Thixotropy, and Piezoelectric Transduction** | 🟡 En preparación | — |
+| **06** | **Tratado de Cronobiología de Campo y Ritmos Solitónicos** | **Treatise on Field Chronobiology and Solitonic Rhythms** | 🟡 En preparación | — |
+| **07** | **El Chasis Toroidal: Biofísica de Sistemas, Hemodinámica no Lineal y Electrodinámica del Organismo** | **The Toroidal Chassis: Systems Biophysics, Non-Linear Hemodynamics, and Electrodynamics of the Organism** | 🟢 Publicado | [`10.5281/zenodo.25090086`](https://doi.org) |
+
+---
+
+## 🛠 Estructura del Repositorio / Repository Structure
+
+* `es/` — Monográficos completos en español en formato Markdown (`.md`) y PDF.
+* `en/` — Complete monographs in English in Markdown (`.md`) and PDF formats.
+
+---
+
+## 🏛 Licencia y Citación / License & Citation
+
+Este material se distribuye en acceso abierto bajo licencia **Creative Commons Attribution 4.0 International (CC BY 4.0)** / **MIT License**.  
+**Autor / Author:** José Antonio Márquez Adán.
