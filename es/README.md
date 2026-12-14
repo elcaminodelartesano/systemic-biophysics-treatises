@@ -1,49 +1,16 @@
-# El Chasis Toroidal: Biofísica de Sistemas, Hemodinámica no Lineal y Electrodinámica del Organismo
+# Tratados de Biofísica Sistémica (Serie en Español)
+**Serie de 7 Monográficos sobre Biofísica No Lineal, Electrodinámica Tisular y Autarquía del Terreno Biológico**
 
-> **Monografía técnica y marco biofísico de sistemas para la comprensión no lineal del chasis humano.** 
+> 🇬🇧 [View English Index](../en/README.md) | 🏠 [Volver al Repositorio Principal](../README.md)
 
-## Descripción del Repositorio
+---
 
-Este repositorio contiene la especificación técnica completa y el desarrollo monográfico de **El Chasis Toroidal**, una propuesta epistemológica y biofísica que desplaza el paradigma reduccionista-mecanicista de la medicina convencional hacia un modelo unificado basado en la **termodinámica de procesos irreversibles fuera del equilibrio**, la **electrodinámica cuántica tisular (QED)** y la **física de la información biológica**.
+## 📚 Índice de Monográficos
 
-El trabajo desarticula la visión de la célula como una solución acuosa pasiva ("bolsa de enzimas") y la del corazón como una bomba hidráulica de presión positiva pura, redefiniendo al ser humano como un **circuito resonador toroidal de alta impedancia** y un **sistema disipativo autopoietico**.
-## Contenido y Estructura de la Monografía
-
-El texto se divide en 7 módulos interconectados:
-
-1. **Epistemología Biofísica y Límites del Reduccionismo Biomédico**  
-    - Crisis del paradigma cartesiano en patologías complejas y síndromes degenerativos.
-    - Transición hacia estructuras disipativas (Prigogine) y autopoiesis (Maturana/Varela).
-    - Electrodinámica Cuántica (QED) y Dominios de Coherencia en el agua celular (Del Giudice, Preparata).
-2. **Hemodinámica Toroidal y Dinámica de Fluidos Vasculares No Lineales**
-    - Inconsistencia bioenergética e hidrostática del modelo de bomba cardíaca (Pettigrew, Marinelli, Furst).
-    - El corazón como acelerador de vórtices y sensor de impedancia (4D-Flow MRI).
-    - Optimización del _Wall Shear Stress_ (WSS) y el glicocálix vascular como transductor piezoeléctrico/dieléctrico.
-    - Física de coloides, teoría DLVO y preservación del Potencial Zeta ($\zeta$) en los eritrocitos.
-3. **La Matriz del Agua Interfacial: Electrodinámica del Agua de Fase de Exclusión (EZ Water)**
-    - Crítica a la teoría de las bombas iónicas de ATP (Hipótesis de Asociación-Inducción de Gilbert Ling).
-    - Estructura cristalino-líquida del agua $H_3O_2^-$ y separación de cargas (Gerald Pollack).
-    - La batería electroquímica tisular y conducción de protones por mecanismo de Grotthuss.
-    - Protocolos de recarga: Fotobiomodulación por infrarrojo cercano (NIR), _Earthing/Grounding_ y dinamización vorticial.
-4. **La Red Fascial como Matriz Semiconductora y Tensegridad Bioeléctrica**
-    - Arquitectura de Biotensegridad mecánica y mecanotransducción nuclear (Donald Ingber).
-    - Piezoelectricidad y semiconducción del colágeno de triple hélice (Fukada, Becker, Szent-Györgyi).
-    - Intervención somática, tixotropía y eliminación de la fricción estructural.
-5. **Termodinámica del Estrés: Impedancia Sistémica y Neuro-Bioseguridad**  
-    - Transición de fase del chasis: de la superconductividad coherente a la resistencia óhmica disipativa.
-    - Variabilidad de la Frecuencia Cardíaca (VHR), coherencia cardiorrespiratoria a $0.1\text{ Hz}$ y tono vagal.
-    - Protocolos de regulación: pausas de neutralidad atencional, modulación en frecuencia de resonancia e higiene dopaminérgica.
-6. **La Medicina de la Autonomía: Autarquía Biológica del Operador**
-    - Ruptura con la expropiación asistencialista (Ivan Illich).
-    - Matriz de auditoría diaria del hardware biológico (combustible limpio, recarga dieléctrica, mecanotransducción, barrido glinfático nocturno).
-    - Inmunidad natural mediante la alineación de campo.
-7. **Aparato Bibliográfico**  
-    - Catálogo de más de 45 fuentes primarias estructuradas en formato APA/Vancouver.
-## Objetivos del Proyecto
-
-- **Sintetizar** las investigaciones de la física de la materia condensada, la bioelectricidad y la hemodinámica no lineal en un marco teórico unificado.
-- **Ofrecer un manual operativo** para la autarquía y la gestión del hardware biológico por parte del propio operador.
-- **Servir de base conceptual** para el desarrollo de herramientas de auditoría, sensores biométricos y protocolos de recalibración de impedancia tisular.
-# Licencia
-
-Este material se distribuye bajo la licencia **MIT / Creative Commons Attribution 4.0 International (CC BY 4.0)**, permitiendo su estudio, difusión, modificación y aplicación libre con cita de autoría.
+1. 🟢 **[Monográfico nº 1: Tratado de Fotodinámica Mitocondrial y Coherencia Óptica Tisular](./Tratado%20de%20Fotodinamica%20Mitocondrial%20y%20Coherencia%20Optica%20Tisular.md)** *(Disponible)*
+2. 🟡 **Monográfico nº 2: Tratado de Neuro-Bioseguridad y Cibernética de la Memoria** *(En preparación)*
+3. 🟡 **Monográfico nº 3: Tratado de Termodinámica de los Insumos y Física Informacional del Alimento** *(En preparación)*
+4. 🟡 **Monográfico nº 4: Tratado de Ósmosis Vagal y Biofísica del Freno Autonómico** *(En preparación)*
+5. 🟡 **Monográfico nº 5: Tratado de Fascia, Tixotropía y Transducción Piezoeléctrica** *(En preparación)*
+6. 🟡 **Monográfico nº 6: Tratado de Cronobiología de Campo y Ritmos Solitónicos** *(En preparación)*
+7. 🟢 **[Monográfico nº 7: El Chasis Toroidal: Biofísica de Sistemas, Hemodinámica no Lineal y Electrodinámica del Organismo](./El%20Chasis%20Toroidal.md)** *(Publicado — DOI: `10.5281/zenodo.25090086`)*
