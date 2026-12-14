@@ -1,4 +1,4 @@
-Monográfico nº1
+Monográfico nº7
 
 # El Chasis Toroidal: Biofísica de Sistemas, Hemodinámica no Lineal y la Electrodinámica del Organismo
 
