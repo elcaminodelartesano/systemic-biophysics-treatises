@@ -5,7 +5,7 @@
 
 **PACS Classification:** `87.19.La` (Neurophysiology), `87.19.R-` (Cardiovascular dynamics / Glymphatic flow), `87.19.lv` (Learning and memory), `87.85.J-` (Bioelectricity and morphogenetic fields), `05.45.-a` (Nonlinear dynamics and chaos)  
 **Archive & Version:** Open Repository on GitHub (`https://github.com`) · December 2026  
-**Official DOI:** `10.5281/zenodo.25202968` · Open Repository Zenodo / CERN · December 2026
+**Official DOI:** `pendiente  · Open Repository Zenodo / CERN · December 2026
 
 ---
 
