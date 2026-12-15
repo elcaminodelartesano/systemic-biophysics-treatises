@@ -5,12 +5,13 @@
 
 ---
 
-## 📚 Available & Upcoming Monographs
+## 📚 Index of Monographs
 
-1. 🟢 **[Monograph No. 1: Treatise on Mitochondrial Photodynamics and Tissue Optical Coherence](./Treatise%20on%20Mitochondrial%20Photodynamics%20and%20Tissue%20Optical%20Coherence.md)** *(Available)*
-2. 🟡 **Monograph No. 2: Treatise on Neuro-Biosecurity and Cybernetics of Memory** *(In preparation)*
+1. 🟢 **[Monograph No. 1: Treatise on Mitochondrial Photodynamics and Tissue Optical Coherence](./No.%201%20Treatise%20on%20Mitochondrial%20Photodynamics%20and%20Tissue%20Optical%20Coherence.md)** *(Available — Zenodo on 17/12/2026)*
+2. 🟢 **[Monograph No. 2: Treatise on Neuro-Biosecurity and Cybernetics of Memory](./No.%202%20Treatise%20on%20Neuro-Biosecurity%20and%20Cybernetics%20of%20Memory.md)** *(Available — Zenodo on 24/12/2026)*
 3. 🟡 **Monograph No. 3: Treatise on Thermodynamics of Inputs and Informational Physics of Nutrition** *(In preparation)*
 4. 🟡 **Monograph No. 4: Treatise on Vagal Osmosis and Biophysics of the Autonomic Brake** *(In preparation)*
 5. 🟡 **Monograph No. 5: Treatise on Fascia, Thixotropy, and Piezoelectric Transduction** *(In preparation)*
 6. 🟡 **Monograph No. 6: Treatise on Field Chronobiology and Solitonic Rhythms** *(In preparation)*
-7. 🟢 **[Monograph No. 7: The Toroidal Chassis: Systems Biophysics, Non-Linear Hemodynamics, and Electrodynamics of the Organism](./The%20Toroidal%20Chassis.md)** *(Published — DOI: `10.5281/zenodo.25090086`)*
+7. 🟢 **[Monograph No. 7: The Toroidal Chassis: Systems Biophysics, Non-Linear Hemodynamics, and Electrodynamics of the Organism](./No.%207%20The%20Toroidal%20Chassis.md)** *(Published — DOI: [`10.5281/zenodo.25090086`](https://doi.org))*
+
