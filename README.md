@@ -18,14 +18,14 @@ This repository houses the complete technical specification and theoretical deve
 
 ## 📚 Índice de los 7 Monográficos / Index of the 7 Monographs
 
-| Nº | Título en Español (`es/`) | English Title (`en/`) | Estado / Status | DOI (Zenodo / CERN) |
+| Nº | Título en Español (`es/`) | English Title (`en/`) | Lanzamiento / Release | DOI (Zenodo / CERN) |
 | :-: | :--- | :--- | :---: | :--- |
-| **01** | **Tratado de Fotodinámica Mitocondrial y Coherencia Óptica Tisular** | **Treatise on Mitochondrial Photodynamics and Tissue Optical Coherence** | 🟢 Disponible *(17/12/2026)* | [`10.5281/zenodo.25202968`](https://doi.org) |
-| **02** | **Tratado de Neuro-Bioseguridad y Cibernética de la Memoria** | **Treatise on Neuro-Biosecurity and Cybernetics of Memory** | 🟢 Disponible *(24/12/2026)* | [`10.5281/zenodo.25252116`](https://doi.org) |
-| **03** | **Tratado de Termodinámica de los Insumos y Física Informacional del Alimento** | **Treatise on Thermodynamics of Inputs and Informational Physics of Nutrition** | 🟡 En preparación | — |
-| **04** | **Tratado de Ósmosis Vagal y Biofísica del Freno Autonómico** | **Treatise on Vagal Osmosis and Biophysics of the Autonomic Brake** | 🟡 En preparación | — |
-| **05** | **Tratado de Fascia, Tixotropía y Transducción Piezoeléctrica** | **Treatise on Fascia, Thixotropy, and Piezoelectric Transduction** | 🟡 En preparación | — |
-| **06** | **Tratado de Cronobiología de Campo y Ritmos Solitónicos** | **Treatise on Field Chronobiology and Solitonic Rhythms** | 🟡 En preparación | — |
+| **01** | **Tratado de Fotodinámica Mitocondrial y Coherencia Óptica Tisular** | **Treatise on Mitochondrial Photodynamics and Tissue Optical Coherence** | 🟢 17/12/2026 | [`10.5281/zenodo.25202968`](https://doi.org) |
+| **02** | **Tratado de Neuro-Bioseguridad y Cibernética de la Memoria** | **Treatise on Neuro-Biosecurity and Cybernetics of Memory** | 🟢 24/12/2026 | [`10.5281/zenodo.25252116`](https://doi.org) |
+| **03** | **Tratado de Termodinámica de los Insumos y Física Informacional del Alimento** | **Treatise on Thermodynamics of Inputs and Informational Physics of Nutrition** | 🟡 30/12/2026 | *Próximamente* |
+| **04** | **Tratado de Ósmosis Vagal y Biofísica del Freno Autonómico** | **Treatise on Vagal Osmosis and Biophysics of the Autonomic Brake** | 🟡 07/01/2027 | *Próximamente* |
+| **05** | **Tratado de Fascia, Tixotropía y Transducción Piezoeléctrica** | **Treatise on Fascia, Thixotropy, and Piezoelectric Transduction** | 🟡 15/01/2027 | *Próximamente* |
+| **06** | **Tratado de Cronobiología de Campo y Ritmos Solitónicos** | **Treatise on Field Chronobiology and Solitonic Rhythms** | 🟡 22/01/2027 | *Próximamente* |
 | **07** | **El Chasis Toroidal: Biofísica de Sistemas, Hemodinámica no Lineal y Electrodinámica del Organismo** | **The Toroidal Chassis: Systems Biophysics, Non-Linear Hemodynamics, and Electrodynamics of the Organism** | 🟢 Publicado | [`10.5281/zenodo.25090086`](https://doi.org) |
 
 ---
