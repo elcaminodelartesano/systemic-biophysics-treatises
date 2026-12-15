@@ -2,6 +2,10 @@ Monográfico nº7
 
 # El Chasis Toroidal: Biofísica de Sistemas, Hemodinámica no Lineal y la Electrodinámica del Organismo
 
+Archivo y Versión: Repositorio Abierto en GitHub (https://github.com/elcaminodelartesano/el-chasis-toroidal) · Diciembre de 2026
+
+DOI Oficial: 10.5281/zenodo.25090086 · Repositorio Abierto Zenodo / CERN · Diciembre de 2026
+
 ## Índice de la Monografía y Especificación Técnica
 
 ### **1. Epistemología Biofísica y Límites del Reduccionismo Biomédico**
