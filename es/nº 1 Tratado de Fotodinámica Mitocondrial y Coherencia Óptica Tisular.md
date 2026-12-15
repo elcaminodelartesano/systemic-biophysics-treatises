@@ -3,6 +3,7 @@ Monográfico nº 1
 ###### **La Física del Sol en la Materia Condensada, la Conversión Dieléctrica del Fotón y la Señalización Biofotónica**
 
 **Clasificación PACS:** `87.16.Uv` (Mitochondrial dynamics), `87.15.M-` (Spectroscopy of biomolecules), `87.50.-a` (Effects of electromagnetic fields on biological systems), `82.39.Pq` (Biochemical energy conversion)
+
 Archivo y Versión: Repositorio Abierto en GitHub (https://github.com/elcaminodelartesano/systemic-biophysics-treatises) · Diciembre de 2026
 
 DOI Oficial: 10.5281/zenodo.25202968· Repositorio Abierto Zenodo / CERN · Diciembre de 2026
