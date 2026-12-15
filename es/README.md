@@ -8,7 +8,7 @@
 ## 📚 Índice de Monográficos
 
 1. 🟢 **[Monográfico nº 1: Tratado de Fotodinámica Mitocondrial y Coherencia Óptica Tisular](./n%C2%BA%201%20Tratado%20de%20Fotodin%C3%A1mica%20Mitocondrial%20y%20Coherencia%20%C3%93ptica%20Tisular.md)** *(Disponible — Zenodo el 17/12/2026)*
-2. 🟢 **[Monográfico nº 2: Tratado de Neuro-Bioseguridad y Cibernética de la Memoria](./n%C2%BA%202%20Tratado%20de%20Neuro-Bioseguridad%20y%20Cibern%C3%A9tica%20de%20la%20Memoria.md)** *(Disponible — DOI: (Disponible — Zenodo el 24/12/2026*
+2. 🟢 **[Monográfico nº 2: Tratado de Neuro-Bioseguridad y Cibernética de la Memoria](./n%C2%BA%202%20Tratado%20de%20Neuro-Bioseguridad%20y%20Cibern%C3%A9tica%20de%20la%20Memoria.md)** *(Disponible — Zenodo el 24/12/2026)*
 3. 🟡 **Monográfico nº 3: Tratado de Termodinámica de los Insumos y Física Informacional del Alimento** *(En preparación)*
 4. 🟡 **Monográfico nº 4: Tratado de Ósmosis Vagal y Biofísica del Freno Autonómico** *(En preparación)*
 5. 🟡 **Monográfico nº 5: Tratado de Fascia, Tixotropía y Transducción Piezoeléctrica** *(En preparación)*
