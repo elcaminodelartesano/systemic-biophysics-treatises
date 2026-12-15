@@ -2,6 +2,8 @@ Monográfico nº7
 
 # El Chasis Toroidal: Biofísica de Sistemas, Hemodinámica no Lineal y la Electrodinámica del Organismo
 
+Clasificación PACS: 87.19.La (Neurophysiology), 87.19.R- (Cardiovascular dynamics / Glymphatic flow), 87.19.lv (Learning and memory), 87.85.J- (Bioelectricity and morphogenetic fields), 05.45.-a (Nonlinear dynamics and chaos)
+
 Archivo y Versión: Repositorio Abierto en GitHub (https://github.com/elcaminodelartesano/el-chasis-toroidal) · Diciembre de 2026
 
 DOI Oficial: 10.5281/zenodo.25090086 · Repositorio Abierto Zenodo / CERN · Diciembre de 2026
